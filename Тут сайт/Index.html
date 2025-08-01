@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <script src="modal.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="/admin" href="./admin.html">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Aclonica&family=Kaisei+Opti:wght@400;500;700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Rubik+Bubbles&family=Rubik:wght@300&display=swap"
+        rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Peer learning</title>
+</head>
+<body>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuIcon = document.querySelector('.headerImageMenu');
+            const nav = document.querySelector('nav');
+            
+            menuIcon.addEventListener('click', function() {
+                nav.classList.toggle('mobile-active');
+            });
+        });
+        document.addEventListener('DOMContentLoaded', function() {
+    const modal = document.getElementById('modal');
+    const closeModal = document.getElementById('closeModal');
+    const openModal = document.getElementById('openModal');
+    const formInputs = document.querySelectorAll('.modalTextWindow');
+
+    // Открытие модалки
+    openModal.addEventListener('click', () => {
+        modal.style.display = 'flex';
+    });
+
+    // Закрытие модалки при клике на фон
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            modal.style.display = 'none';
+        }
+    });
+
+    // Проверка данных при нажатии "Готово"
+    closeModal.addEventListener('click', function() {
+        let isValid = true;
+        
+        // Сбрасываем ошибки
+        formInputs.forEach(input => {
+            input.classList.remove('error');
+            const errorSpan = input.nextElementSibling;
+            if (errorSpan && errorSpan.classList.contains('error-message')) {
+                errorSpan.remove();
+            }
+        });
+
+        // Проверяем каждое поле
+        formInputs.forEach(input => {
+            if (!input.value.trim()) {
+                isValid = false;
+                input.classList.add('error');
+                
+                // Создаем сообщение об ошибке
+                const errorSpan = document.createElement('span');
+                errorSpan.className = 'error-message';
+                errorSpan.textContent = 'Это поле обязательно';
+                input.parentNode.insertBefore(errorSpan, input.nextSibling);
+            }
+        });
+
+        // Если все заполнено, закрываем модалку
+        if (isValid) {
+            modal.style.display = 'none';
+            
+            // Здесь можно добавить отправку данных на сервер
+            console.log('Данные для отправки:', {
+                fullname: document.getElementById('fullname').value,
+                city: document.getElementById('city').value,
+                phone: document.getElementById('phone').value,
+                education: document.getElementById('education').value,
+                skills: document.getElementById('skills').value,
+                desired_skills: document.getElementById('desired_skills').value
+            });
+        }
+    });
+});
+    </script>
+    <div id="modal" class="modalWindow">
+        
+
+            <div class="modalInfo">
+    <p class="modalText">Стань участником Peer learning</p>
+    <form>
+        <div class="input-container">
+            <input id="fullname" class="modalTextWindow" type="text" placeholder="ФИО" required>
+        </div>
+        <div class="input-container">
+            <input id="city" class="modalTextWindow" type="text" placeholder="Город проживания" required>
+        </div>
+        <div class="input-container">
+            <input id="phone" class="modalTextWindow" type="text" placeholder="Номер телефона" required>
+        </div>
+        <div class="input-container">
+            <input id="education" class="modalTextWindow" type="text" placeholder="Образование" required>
+        </div>
+        <div class="input-container">
+            <input id="skills" class="modalTextWindow" type="text" placeholder="Ваши навыки/чему можете обучить" required>
+        </div>
+        <div class="input-container">
+            <input id="desired_skills" class="modalTextWindow" type="text" placeholder="Чему бы вы хотели обучиться" required>
+        </div>
+    </form>
+    <button class="modalButton" id="closeModal" type="button">Готово</button>
+</div>
+
+    </div>
+    <header>
+        <div class="container">
+                    <div class="headerBackground">
+                    <div class="headerInfo">
+                        <nav>
+                            <a class="navElement" href="#">О компании</a>
+                            <a class="navElement" href="#">Наша команда</a>
+                            <a class="navElement" href="#">Отзывы</a>
+                        </nav>
+                    <div class="headerLogo">
+                        <img class="headerImageMenu" src="./image/SVG/menu.svg" alt="">
+                        <img class="headerLogoImage" src="image/SVG/logo.svg" alt="">
+                        <a class="headerLogoText" href="">Peer learning</a>
+                    </div>
+                    <button class="headerBtn" id="openModal">Стать участником</button>
+
+                    </div>
+            </div>
+        </div>
+        </header>
+    
+<section class="intro">
+    <div class="container">
+        <div class="introBg">
+            <div class="introInfo">
+                <div class="introInfoRmation">
+                <h1 class="introInfoTittle">Peer learning</h1>
+                <p class="introInfoText">это онлайн ресурс, предназначенный для педагогов, методистов, студентов и всех, кто интересуется
+                    образованием. Здесь вы найдете статьи, новости, видеоуроки, методические рекомендации и другую полезную информацию, а
+                    также сможете загрузить свою. Портал предоставляет возможность общаться с коллегами, делиться опытом и обсуждать
+                    актуальные проблемы образования.</p>
+                </div>
+                <div class="introInfoRmation">
+                <h1 class="introInfoTittle">Цель нашего проекта</h1>
+                    <p class="introInfoText">
+                     сделать образованеи доступным, интересным и эффективным для каждого пользователя. Присоединяйтесь
+                    к нам и начните свой путь к успеху в сфере образования. </p>
+                </div>
+                </div>
+        </div>
+    </div>
+</section>
+
+<section class="about">
+    <div class="container">
+        <div class="aboutBg">
+            <div class="aboutTittle">Как устроена наша платформа?</div>
+            <div class="aboutInfo">
+                <div class="aboutInfoCard">
+                    <div class="aboutInfoCardBg">
+                        <p class="aboutInfoCardText">1.Необходимо заполнить личные данные, 
+                            а также контактную информацию для связи с вами.</p>
+                        <p class="aboutInfoCardText">2.Ввести наименование ваших умений/навыков, чему можете научить.</p>
+                        <p class="aboutInfoCardText">3.Указать, чему вас могут обучить на нашей платформе.</p>
+                        <p class="aboutInfoCardText">4.Представитель платформы свяжется с вами для подтверждения личных данных..</p>
+                        <p class="aboutInfoCardText">5.Представитель платформы соединит вас с нужным человеком.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section>
+    <div class="comanda">
+        <div class="container">
+            <div class="comandaBackground">
+                <div class="comandaTittle">Наша команда:</div>
+                <div class="comandaPhotos">
+                    <div class="comandaPhoto">
+                        <img class="comandaImage" src="./image/Михаил.png" alt="">
+                        <p class="comandaText">Осгунцев Михаил</p>
+                    </div>
+                    <div class="comandaPhoto">
+                        <img class="comandaImage" src="./image/Сергей.png" alt="">
+                        <p class="comandaText">Иванов Сергей</p>
+                    </div>
+                    <div class="comandaPhoto">
+                        <img class="comandaImage" src="./image/Татьяна.png" alt="">
+                        <p class="comandaText">Алтаева Татьяна</p>
+                    </div>
+                    <div class="comandaPhoto">
+                        <img class="comandaImage" src="./image/Александр.png" alt="">
+                        <p class="comandaText">Снегирёв Александр</p>
+                    </div>
+                </div>
+                <div class="comandaBottom">
+                    <a class="comandaBottom" href="">Связаться со специалистами</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="Links">
+    <div class="container">
+        <div class="LinksBackground">
+            <div class="LinksText">
+                <nav>
+                    <a class="LinksElement" href="./posts.html">Cтатьи</a>
+                </nav>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="Comments">
+    <div class="container">
+        <div class="CommentsBackground">
+            <div class="CommentsTittle">Отзывы клиентов:</div>
+            <div class="CommentsInfo">
+                <div class="CommentsCard">
+                    <div class="CommentsCardBlock">
+                        <div class="CommentsCardBackground">
+                            <p class="CommentsCardText">“Благодаря этому сайту я смог наладить обмен опытом с коллегами из других стран и
+                                регионов. Здесь я нашёл
+                                единомышленников, с которыми обсуждаю актуальные проблемы образования и делимся своими успехами и достижениями.
+                                Очень
+                                полезный и информативный ресурс!”</p>
+                            </div>
+                            <div class="CommentsCardBlockDown">
+                                <img class="CommentsImage" src="./image/SVG/Name.svg" alt="">
+                                <p class="CommentsCardName"> Семёнов Александр</p>
+
+                            </div>
+                    </div>
+                    <div class="CommentsCardBlock">
+                        <div class="CommentsCardBackground">
+                            <p class="CommentsCardText">“Peer learning стал незаменимым помощником для меня и моих коллег. Здесь мы находим
+                                интересные статьи, видеоуроки и
+                                методические разработки, которые помогают нам совершенствовать наши навыки и повышать качество обучения.
+                                Благодаря этому
+                                порталу мы можем обмениваться опытом и находить новые подходы к преподаванию. Рекомендую этот ресурс всем
+                                педагогам и
+                                специалистам в области образования.”</p>
+                        </div>
+                        <div class="CommentsCardBlockDown">
+                            <img class="CommentsImage1" src="./image/SVG/Name.svg" alt="">
+                            <p class="CommentsCardName1">Валыпаева Екатерина</p>
+
+                        </div>
+
+                    </div> 
+                    <div class="CommentsCardBlock">
+                        <div class="CommentsCardBackground">
+                            <p class="CommentsCardText">“Peer learning - это настоящая сокровищница для тех, кто хочет развиваться и
+                                совершенствоваться в своей профессии. Здесь
+                                представлены разнообразные материалы: конспекты, пособия, цифровые образовательные ресурсы и многое другое. Мы
+                                активно
+                                используем этот портал для обмена опытом и поиска новых идей. Качество образования значительно возросло
+                                благодаря этому
+                                ресурсу!”</p>
+                        </div>
+                        <div class="CommentsCardBlockDown">
+                            <img class="CommentsImage1" src="./image/SVG/Name.svg" alt="">
+                            <p class="CommentsCardName1">Рудаева Ольга</p>
+
+                        </div>
+
+                    </div>
+                    
+                   
+                    
+                </div>
+            </div>
+            <div class="CommentsName">
+               
+                
+            </div>
+
+        </div>
+    </div>
+
+</section>
+<section class="footer">
+    <div class="container">
+        <div class="footerBackground">
+            <div class="footerLogo">
+                <img class="footerLogoImage" src="image/SVG/logo.svg" alt="">
+                <a class="footerLogoText" href="">Peer learning</a>
+            </div>
+            <div class="footerPointer">
+                <a class="footerText" href="">Стать Участником</a>
+                
+            </div>
+            <div class="footerCopyright">
+                <img class="CopyrightImg" src="./image/SVG/Copyright.svg" alt="">
+                <p class="footerCopyrightText">privetded 2024</p>
+
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+
+</body>
+</html>

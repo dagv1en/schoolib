@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="posts.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aclonica&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Статьи</title>
+</head>
+<body>
+    <header>
+    <div class="container">
+            <div class="headerBackground">
+                <div class="headerLogo">
+                    <a class="headerTittle">The article world</a>
+                    <img class="headerImage" src="./image/SVG/magnifier.svg" alt="">
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="intro">
+        <div class="container">
+            <div class="introBg">
+                <div class="introH">
+                    <div class="introPainding">
+                        <div class="introInformation">
+                            <img class="introImg" src="./image/one.png" alt="">
+                        </div>
+                        <div class="introTexts">
+                            <a class="introText" href="./article.html">Готовность преподавателей вуза к онлайн-образованию: цифровая
+                                компетентность, опыт исследования.</a>
+                        </div>
+                    </div>
+                    <div class="introPainding1">
+                        <div class="introInformation">
+                            <img class="introImg1" src="./image/two.png" alt="">
+                        </div>
+                        <div class="introTexts">
+                            <a class="introText" href="./article2.html">Роль обмена знаниями в развитии психолого-педагогической культуры
+                                учителей.</a>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                <div class="introPainding2">
+                    <div class="introInformation">
+                        <img class="introImg"   src="./image/three.png" alt="">
+                    </div>
+                    <div class="introTexts">
+                        <a class="introText" href="./article2.html">Изучение основ концептуализации профессиональных знаний.</a>
+                    </div>
+                </div>
+                
+
+
+            </div>
+        </div>
+    </section>
+    <footer>
+    </footer>
+        <div class="container">
+            <div class="footerBackground">
+                <div class="footerLogo">
+                    <p class="footerLogoText">The article world</p>
+                </div>
+                <div class="Contacts">
+                    <p class="ContactsTittle">Контакты</p>
+                    <p class="ContactsText">Москва, ленинский проспект, д. 17, к 2</p>
+                    <p class="ContactsText">Телефон: +7 (999) 645-53-98</p>
+                    <p class="ContactsText">article world@mail.ru</p>
+                </div>
+    
+            </div>
+        </div>
+        <div id="articles-container"></div>
+
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+    const response = await fetch('get_articles.php');
+    const articles = await response.json();
+    
+    let html = '';
+    articles.forEach(article => {
+        html += `
+        <div class="article-card">
+            <h3>${article.title}</h3>
+            <p>Автор: ${article.author}</p>
+            <p>${article.content.substring(0, 100)}...</p>
+            <a href="article_view.php?id=${article.id}">Читать полностью</a>
+        </div>`;
+    });
+    
+    document.getElementById('articles-container').innerHTML = html;
+});
+</script>
+</body>
+</html>

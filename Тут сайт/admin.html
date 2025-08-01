@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aclonica&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin.css">   
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+</head>
+<body>
+        <div class="Background">
+                <div class="container">
+                    <div class="adminHead">
+                        <p class="adminColumn">№</p>
+                        <p class="adminColumn">ФИО</p>
+                        <p class="adminColumn">Город проживания</p>
+                        <p class="adminColumn">Номер телефона</p>
+                        <p class="adminColumn">Навыки</p>
+                        <p class="adminColumn">Чему хотели бы обучиться</p>
+                        <p class="adminColumn">Статус</p>
+                        
+                    </div>
+                    <div class="adminTbody">
+                        <div class="adminRow">
+                            <p class="adminColumn"></p>
+                            <p class="adminColumn"></p>
+                            <p class="adminColumn"></p>
+                            <p class="adminColumn"></p>
+                            <p class="adminColumn"></p>
+                            <p class="adminColumn"></p>
+                            <p class="adminColumn"></p>
+                        </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            try {
+                const response = await fetch('http://localhost/PeerLearning/get_submissions.php', {
+                    credentials: 'include' 
+                });
+        
+                
+                if (!response.ok) {
+                    const error = await response.json();
+                    throw new Error(error.error || 'Ошибка сервера');
+                }
+        
+                const data = await response.json();
+                const tbody = document.querySelector('.adminTbody');
+        
+                
+                tbody.innerHTML = '';
+        
+                
+                data.forEach((sub, index) => {
+                    const row = `
+                        <div class="adminRow">
+                            <p class="adminColumn">${index + 1}</p>
+                            <p class="adminColumn">${sub.fullname}</p>
+                            <p class="adminColumn">${sub.city}</p>
+                            <p class="adminColumn">${sub.phone}</p>
+                            <p class="adminColumn">${sub.education}</p>
+                            <p class="adminColumn">${sub.skills}</p>
+                            <p class="adminColumn">${sub.desired_skills}</p>
+                        </div>
+                    `;
+                    tbody.insertAdjacentHTML('beforeend', row);
+                });
+            } catch (error) {
+                console.error('Ошибка:', error);
+                alert('Не удалось загрузить данные: ' + error.message);
+            }
+        });
+        </script>
+</body>
+</html>

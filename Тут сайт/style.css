@@ -1,0 +1,566 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Aclonica", sans-serif;
+}
+
+.container {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 auto;
+}
+
+a{
+    text-decoration: none;
+}
+
+
+.headerBackground {
+    background-color: #555F71;
+    display: flex;
+    height: 65px;
+    /* align-items: center;
+    justify-content: space-between; */
+}
+
+.headerImageMenu{
+    display: none;
+}
+
+.headerInfo{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.navElement{
+    font-size: 16px;
+    color: #000000;
+    margin-left: 21px;
+    font-weight: bold;
+}
+
+.navElement:hover{
+    color: #363434;
+    transition: 0.5s;
+
+}
+
+.headerLogo{
+    display: flex;
+    align-items: center;
+}
+
+.headerLogoImage{
+    margin-left: 186px;
+}
+.headerLogoText{
+    font-size: 24px;
+    color: #000000;
+    margin-left: 9px;
+
+}
+
+.headerBtn{
+    background: none;
+    border: none;
+    text-decoration: underline;
+    color: #000000;
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 428px;
+}
+
+.headerBtn:hover{
+    color: #363434;
+    transition: 0.5s;
+}
+
+.introBg{
+    background-image: url(image/IntroBg.png);
+    width: 100%;
+    min-height: 351px;
+    display: flex;
+
+}
+
+.introInfo{
+    display: flex;
+    justify-content: space-around;
+    margin: 15px;
+}
+
+.introInfoRmation{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 15px;
+}
+
+
+.introInfoTittle{
+    color: #FFFFFF;
+    font-size: 40px;
+    margin: 0;
+}
+
+.introInfoText{
+    color: #FFFFFF;
+    font-size: 24px;
+    margin: 0;
+}
+
+.aboutBg{
+    background-color: #555F71;
+    width: 100%;
+    height: 809px;
+
+}
+
+.aboutTittle{
+    text-align: center;
+    font-size: 40px;
+    color: #000000;
+
+}
+
+.aboutInfoCardText{
+    background-color: #D9D9D9;
+    height: 87px;
+    width: 1149px;
+    color: #5B7AB7;
+    margin-left: 125px;
+    font-size: 32px;
+    border-radius: 87px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.comandaBackground{
+    background-image: url(image/ComandaBg.png);
+    height: 798px;
+}
+
+.comandaTittle{
+    font-size: 48px;
+    text-align: center;
+    color: #000000;
+}
+
+.comandaPhotos{
+    flex-direction: row;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-left: 185px;
+    margin-top: 29px;
+    margin-bottom: 41px;
+    margin-right: 200px;
+}
+
+.comandaPhoto{
+    margin-right: 30px;
+    margin-left: 80px;
+}
+
+.comandaText{
+    font-size: 24px;
+    text-align: center;
+}
+
+.comandaBottom{
+    text-align: right;
+    margin-right: 18px;
+    text-decoration: underline;
+    color: #000000;
+    font-size: 24px;
+
+}
+.comandaBottom:hover{
+    color: #363434;
+    transition: 0.5s;
+
+}
+
+.LinksBackground{
+    background-color: #555F71;
+    height: 139px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.LinksElement{
+    font-size: 40px;
+    color: #000000;
+    text-decoration: underline;
+    margin-left: 631px;
+ 
+}
+
+.LinksElement:hover{
+    color: #363434;
+    transition: 0.5s;
+}
+
+.CommentsBackground{
+    background-image: url(image/ComentsBg.png);
+    height: 533px;
+}
+
+.CommentsTittle{
+
+    font-size: 40px;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.CommentsCardBackground{
+    background-color: #39383E;
+    width: 434px;
+    height: 326px;
+    border-radius: 69px;
+    margin-top: 84px;
+    margin-left: 20px;
+}
+.CommentsCardText{
+    font-size: 16px;
+    color: #D9D9D9;
+    margin-left: 25px;
+    margin-right: 20px;
+    margin-top: 68px;
+
+}
+.CommentsCardBlock{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.CommentsCard{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-right: 18px;
+}
+
+.CommentsName{
+    display: flex;
+}
+
+.CommentsCardName{
+    font-size: 20px;
+    color: #D9D9D9;
+    display: flex;
+}
+
+.CommentsImage{
+    margin-right: 4px;
+    margin-left: 95px;
+    margin: 0;
+}
+
+.CommentsImage1{
+
+    margin-left: 220px;
+    margin-right: 4px;
+    margin: 0;
+}
+
+.CommentsCardName1{
+    font-size: 20px;
+    color: #D9D9D9;
+
+}
+
+.footerBackground{
+    background-color: #555F71;
+    height: 109px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footerLogoText{
+    color: #000000;
+    font-size: 24px;
+    display: flex;
+    margin-top: 18px;
+    margin-left: 8px;
+}
+
+.footerLogo{
+    display: flex;
+    align-items: center;
+}
+
+.footerLogoImage{
+    margin-top: 18px;
+}
+
+.footerText{
+    font-size: 32px;
+    color: #000000;
+    font-weight: bold;
+    margin: 0;
+}
+
+.footerText:hover{
+    color: #363434;
+    transition: 0.5s;
+
+}
+
+.CopyrightImg{
+    display: flex;
+    align-items: center;
+}
+
+.footerCopyright{
+    text-align: right;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+
+
+}
+/* Стили для скрытия модалки */
+/* .hidden {
+    display: none !important;
+} */
+
+/* Базовые стили модального окна */
+.modalWindow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.3s ease;
+
+}
+
+.modalInfo {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+
+
+.modalText{
+    font-size: 20px;
+}
+.modalTextWindow{
+    background-color: #5B7AB7;
+    border-radius: 50px;
+    width: 530px;
+    height: 35px;
+    font-size: 16px;
+    color: #000000;
+    padding-left: 5px;
+    margin-bottom: 10px;
+    margin-left: 20px;
+}
+
+.modalTextWindow::placeholder {
+    color: white;
+}
+
+.modalButton{
+    background: #475F8D;
+    color: white;
+    height: 40px;
+    width: 200px;
+    border-radius: 50px;
+    
+}
+
+/* .visibleBox {
+    display: none;
+} */
+.CommentsCardBlockDown{
+    display: flex;
+    flex-direction: row;
+}
+
+
+/* Медиа-запрос для экранов <800px */
+@media (max-width: 800px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    /* Шапка */
+    .headerInfo {
+        flex-wrap: wrap;
+        padding: 10px 0;
+    }
+    
+    .headerLogo {
+        order: 1;
+        width: 70%;
+    }
+    
+    .headerBtn {
+        order: 2;
+        margin: 10px auto 0;
+        width: 100%;
+        text-align: center;
+    }
+    
+    nav {
+        display: none;
+        order: 3;
+        width: 100%;
+        flex-direction: column;
+        margin-top: 15px;
+    }
+    
+    nav.mobile-active {
+        display: flex;
+    }
+    
+    .navElement {
+        margin: 5px 0;
+        padding: 8px;
+        background: rgba(0,0,0,0.1);
+        border-radius: 4px;
+        text-align: center;
+    }
+    
+    .headerImageMenu {
+        display: block;
+        order: 0;
+        margin-right: 15px;
+    }
+    
+    /* Блок intro */
+    .introInfo {
+        flex-direction: column;
+    }
+    
+    .introInfoRmation {
+        margin-bottom: 30px;
+        width: 100%;
+    }
+    
+    /* Блок about */
+    .aboutInfoCardText {
+        width: 100%;
+        margin-left: 0;
+        font-size: 18px;
+        padding: 10px;
+        height: auto;
+        min-height: 60px;
+    }
+    
+    /* Блок comanda */
+    .comandaPhotos {
+        justify-content: center;
+        margin-left: 0;
+        margin-right: 0;
+    }
+    
+    .comandaPhoto {
+        width: 45%;
+        margin: 10px;
+        box-sizing: border-box;
+    }
+    
+    /* Блок Links */
+    .LinksElement {
+        margin-left: 0;
+        width: 100%;
+        text-align: center;
+    }
+    
+    /* Блок Comments */
+    .CommentsCard {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .CommentsCardBlock {
+        width: 100%;
+        max-width: 500px;
+        margin-bottom: 30px;
+    }
+    
+    .CommentsCardBackground {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+    
+    /* Футер */
+    .footerBackground {
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+    }
+    
+    .footerLogo,
+    .footerPointer,
+    .footerCopyright {
+        margin: 10px 0;
+        justify-content: center;
+    }
+    
+    /* Модальное окно */
+    .modalTextWindow {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+
+/* Стили для ошибок */
+.modalTextWindow.error {
+    border: 2px solid #ff6b6b;
+    background-color: #fff5f5;
+}
+
+.error-message {
+    color: #ff6b6b;
+    font-size: 14px;
+    display: block;
+    margin-top: 5px;
+    margin-left: 25px;
+}
+
+/* Адаптация сообщений об ошибках */
+@media (max-width: 800px) {
+    .error-message {
+        font-size: 12px;
+        margin-left: 15px;
+    }
+}
+
+/* Анимация для модалки при ошибке */
+@keyframes shake {
+    0%, 100% {transform: translateX(0);}
+    10%, 30%, 50%, 70%, 90% {transform: translateX(-10px);}
+    20%, 40%, 60%, 80% {transform: translateX(10px);}
+}
+
+/* Запрещаем закрытие по клику на фон когда форма не отправлена */
+.modalWindow:not(.allow-close) {
+    pointer-events: auto;
+}

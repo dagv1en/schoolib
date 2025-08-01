@@ -1,0 +1,41 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Aclonica", sans-serif;
+}
+
+.container {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 auto;
+}
+.headerBackground{
+    background-color: #393939;
+    height: 106px;
+    display: flex;
+    align-items: center;
+
+}
+.headerTittle{
+    font-size: 32px;
+    color: white;
+    margin-left: 43px;
+}
+.headerImage{
+    margin-left: 1005px;
+}
+.introBg{
+    background-color: #757575;
+}
+.introText{
+    margin-left: 16px;
+    margin-right: 16px;
+    font-size: 24px;
+
+}
+.introTittle{
+    margin-top: 0;
+    font-size: 40px;
+    text-align: center;
+}

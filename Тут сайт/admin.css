@@ -1,0 +1,45 @@
+.TableTittle{
+    font-weight: bold;
+
+}
+
+tr{
+    background-color: goldenrod;
+}
+
+.adminHead {
+    display: grid;
+    grid-template-columns: 1fr repeat(5, 2fr);
+    text-align: center;
+    font-weight: 700;
+    background-color: darkkhaki;
+    color: #fff5e9;
+  }
+  
+  .adminTbody {
+      display: grid;
+      grid-template-rows: repeat(1fr);
+  }
+  
+  .adminTbody :last-child{
+      border-radius: 0px 0px 45px 45px;
+  
+  }
+  
+  .adminRow {
+      display: grid;
+      grid-template-columns: 1fr repeat(5, 2fr);
+      text-align: center;
+      
+  }
+  
+  .adminRow:nth-child(even) {
+      background-color: burlywood;
+      color:#fff5e9 ;
+      
+  }
+  
+  .adminRow:nth-child(odd) {
+      background-color: #fff5e9;
+      color: burlywood;
+  }

@@ -1,0 +1,141 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: "Aclonica", sans-serif;
+}
+
+.container {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 auto;
+}
+
+.headerBackground{
+    background-color: #393939;
+    height: 106px;
+    display: flex;
+    align-items: center;
+
+}
+.headerTittle{
+    font-size: 32px;
+    color: white;
+    margin-left: 43px;
+}
+.headerImage{
+    margin-left: 1005px;
+}
+.introBg{
+    background-color: #57565A;
+    height: 1013px;
+}
+
+.introTexts{
+    width: 456px;
+}
+.introPainding{
+    display: inline-block;
+    margin-left: 109px;
+      margin-top: 80px;
+  
+    
+}
+.introPainding2{
+    display: inline-block;
+    margin-left: 472px;
+    margin-top: 80px;
+
+}
+.introText{
+    text-decoration: underline;
+    color: black;
+    font-weight: bold;
+}
+.introPainding1{
+    display: inline-block;
+    margin-left: 266px;
+      margin-top: 80px;
+      
+    
+}
+.introH{
+    display: flex;
+    flex-direction: row ;
+  
+}
+.headerText{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.footerBackground{
+    background-color: #393939;
+    height: 276px;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+}
+
+.footerLogoText{
+    font-size: 32px;
+    margin: 0%;
+    color: white;
+    margin-left: 43px;
+    
+}
+.footerLogo{
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.footerText{
+    color: white;
+    font-size: 14px;
+    margin-left: 43px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.ContactsTittle{
+    color: white;
+    font-size: 32px;
+    text-align: right;
+    margin-right: 100px;
+    margin-top: 0%;
+}
+.ContactsText{
+    color: white;
+    font-size: 20px;
+    text-align: right;
+    margin-right: 100px;
+}
+
+
+@media(max-width: 360px){
+    .introPainding{
+        margin: 0%;
+    }
+    .introImg{
+        width: 250px;
+        height: 200px;
+        margin-left: 55px;
+    }
+    .introImg1{
+        width: 250px;
+        height: 200px;
+        margin: 0%;
+    }
+    .introText{
+        font-size: 10px;
+        width: 250px;
+    }
+    .introTexts{
+        
+        width: 250px;
+    }
+
+}
